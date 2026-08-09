@@ -13,8 +13,8 @@ from telegram.error import TelegramError
 # =============================================================================
 # CONFIGURACIÓN
 # =============================================================================
-TELEGRAM_BOT_TOKEN = "8854800692:AAHPXJK2MfOMBMUaHj3M97M1ISoyBEiaVaY"  # Obtener de @BotFather
-TELEGRAM_CHAT_ID = "-1004339974466"  # Tu ID de chat o ID del canal
+TELEGRAM_BOT_TOKEN = "******************************"  # Obtener de @BotFather
+TELEGRAM_CHAT_ID = "***********"  # Tu ID de chat o ID del canal
 
 # Archivo para guardar juegos ya notificados
 # Si existe /app/data (Docker), usa esa carpeta, sino usa el directorio del script
