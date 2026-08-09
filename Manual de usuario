@@ -1,0 +1,7 @@
+Unirse al grupo de telegram mediante el siguiente link: https://t.me/+JGSPcFQMnww1NWQx
+una vez adentro el bot se encargara de realizar búsquedas automáticas programadas cada 12 horas tu solo debes esperar
+cuando el bot encuentre un juego con descuento del 100% que no haya sido enviado previamente el automáticamente enviara el link de dicho juego por el grupo de telegram
+tu solo debes entrar en el link adjunto del mensaje, este te enviara directo a la pagina donde puedes reclamar el juego completamente gratis
+cada 7 días la base de datos de limpiara sola garantizando que si un juego estuvo gratis previamente y este mismo vuelve a estarlo pueda ser notificado
+si deseas forzar una búsqueda inmediata eres libre de hacerlo enviando el mensaje /check a través del chat de telegram 
+etiquetar al bot no es del todo necesario pero por hacerlo no va a dejar de funcionar el comando
